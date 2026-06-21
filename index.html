@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Lux Chocolate – Premium Chocolate Shop</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#EC4899',
+            onPrimary: '#FFFFFF',
+            secondary: '#F9A8D4',
+            accent: '#8B5CF6',
+            background: '#FDF2F8',
+            foreground: '#831843',
+            muted: '#F1EEF5',
+            border: '#FBCFE8',
+            destructive: '#DC2626',
+            ring: '#EC4899',
+          },
+          fontFamily: { sans: ['Rubik','Nunito Sans','ui-sans-serif','system-ui'] },
+          backdropBlur: { xs: '4px' },
+          animation: { float: 'float 6s ease-in-out infinite' },
+          keyframes: { float: { '0%,100%': { transform: 'translateY(0)' }, '50%': { transform: 'translateY(-10px)' } } },
+        },
+      },
+    };
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@300;400;500;600;700&family=Rubik:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    *:focus-visible { outline: 2px solid var(--tw-ring-color, #EC4899); outline-offset:2px; }
+    button, a { cursor:pointer; }
+    .glass { background-color: rgba(255,255,255,0.3); backdrop-filter: blur(4px); border: 1px solid rgba(251,207,232,0.3); border-radius: .75rem; box-shadow: 0 10px 15px -3px rgba(0,0,0,0.1); }
+    .transition-all { transition: all .3s ease-out; }
+  </style>
+</head>
+<body class="font-sans bg-background text-foreground antialiased">
+  <section class="relative min-h-screen flex items-center justify-center overflow-hidden">
+    <div class="absolute inset-0 bg-gradient-to-br from-primary to-accent opacity-20 pointer-events-none"></div>
+    <div class="relative z-10 max-w-4xl mx-auto p-6 text-center">
+      <h1 class="text-5xl md:text-7xl font-bold mb-6" style="color: var(--tw-color-foreground);">Indulge in Luxury</h1>
+      <p class="text-lg md:text-xl mb-8">Hand‑crafted, single‑origin chocolate bars delivered to your door.</p>
+      <a href="#shop" class="inline-block px-8 py-3 bg-primary text-onPrimary font-medium rounded-full glass transition-all hover:scale-105 hover:bg-primary/90 focus-visible:bg-primary/90">Shop Now</a>
+    </div>
+    <svg class="absolute left-1/4 top-1/4 w-32 h-32 text-primary/30 animate-float" viewBox="0 0 100 100" fill="currentColor" aria-hidden="true"><circle cx="50" cy="50" r="40"/></svg>
+  </section>
+  <section id="features" class="py-16 bg-muted">
+    <div class="max-w-6xl mx-auto px-4">
+      <h2 class="text-3xl font-semibold text-center mb-12">Why Choose Lux Chocolate?</h2>
+      <div class="grid gap-8 md:grid-cols-3">
+        <div class="glass p-8 text-center transition-all hover:shadow-xl hover:scale-105"><div class="text-5xl mb-4">🌱</div><h3 class="font-medium mb-2">Sustainable Sourcing</h3><p class="text-sm">Only ethically‑farmed beans, direct‑trade with farmers.</p></div>
+        <div class="glass p-8 text-center transition-all hover:shadow-xl hover:scale-105"><div class="text-5xl mb-4">⚡</div><h3 class="font-medium mb-2">Fast Delivery</h3><p class="text-sm">Next‑day shipping with premium packaging.</p></div>
+        <div class="glass p-8 text-center transition-all hover:shadow-xl hover:scale-105"><div class="text-5xl mb-4">🍫</div><h3 class="font-medium mb-2">Exquisite Flavors</h3><p class="text-sm">24 unique blends, limited editions each season.</p></div>
+      </div>
+    </div>
+  </section>
+  <section id="shop" class="py-16 bg-background">
+    <div class="max-w-6xl mx-auto px-4">
+      <h2 class="text-3xl font-semibold text-center mb-12">Our Collections</h2>
+      <div class="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
+        <article class="glass p-6 flex flex-col transition-all hover:shadow-xl hover:scale-105">
+          <img src="https://images.unsplash.com/photo-1608496945065-0b98be3e186c?w=400&auto=format" alt="Dark chocolate bar with sea salt" class="w-full h-48 object-cover rounded-lg mb-4"/>
+          <h3 class="font-medium text-lg mb-2">Midnight Sea‑Salt</h3>
+          <p class="flex-1 text-sm mb-4">70% cacao, hand‑rolled sea‑salt crystals.</p>
+          <div class="flex items-center justify-between"><span class="font-bold text-2xl text-primary">$24.99</span><button class="px-4 py-2 bg-accent text-white rounded-full glass transition-all hover:bg-accent/90 focus-visible:bg-accent/90">Add</button></div>
+        </article>
+        <!-- Duplicate article for more products as needed -->
+      </div>
+    </div>
+  </section>
+  <section class="py-16 bg-gradient-to-r from-primary to-accent text-onPrimary text-center">
+    <div class="max-w-2xl mx-auto">
+      <h2 class="text-4xl font-bold mb-6">Taste the Luxury</h2>
+      <p class="mb-8">Join our subscription and receive a curated selection each month.</p>
+      <a href="#" class="inline-block px-10 py-3 bg-white text-primary font-medium rounded-full glass transition-all hover:scale-105 focus-visible:bg-white/90">Subscribe Now</a>
+    </div>
+  </section>
+  <footer class="py-8 bg-foreground text-onPrimary text-sm text-center">
+    <p>© 2026 Lux Chocolate – All rights reserved.</p>
+    <nav class="mt-4 flex gap-4 justify-center"><a href="#" class="hover:underline">Privacy</a><a href="#" class="hover:underline">Terms</a><a href="#" class="hover:underline">Contact</a></nav>
+  </footer>
+  <script>
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      document.querySelectorAll('.animate-float').forEach(el=>el.style.animation='none');
+    }
+  </script>
+</body>
+</html>
